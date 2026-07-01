@@ -1,0 +1,16 @@
+{
+  "schema_version": "1",
+  "open_source": true,
+  "model_name": "poker44-green-ensemble",
+  "model_version": "v1-projected-2026.06",
+  "framework": "scikit-learn",
+  "license": "MIT",
+  "repo_url": "https://github.com/Ihor-52466/poker44-miner",
+  "repo_commit": "<UNIQUE_COMMIT_PER_MINER>",
+  "model_card_url": "https://github.com/Ihor-52466/poker44-miner/blob/main/MODEL_CARD.md",
+  "training_data_statement": "Trained exclusively on the public Poker44 benchmark released via https://api.poker44.net/api/v1/benchmark. Hands are projected through the validator payload_view (action sub-sampling, bet-size coarsening, seat re-aliasing, hole-card/board nulling) so training matches the served distribution. No private, scraped, or non-benchmark data used.",
+  "training_data_sources": ["https://api.poker44.net/api/v1/benchmark"],
+  "private_data_attestation": "We attest that no private player data, no data outside the official Poker44 benchmark, and no personally identifying information were used to train or operate this model.",
+  "inference_mode": "local",
+  "notes": "Soft-voting ensemble (RandomForest + ExtraTrees + HistGradientBoosting) over table/group-size aware behavioral features. Trained on payload_view-projected benchmark hands; leave-one-date-out AP 0.875."
+}

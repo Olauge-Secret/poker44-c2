@@ -1,0 +1,8 @@
+bittensor==9.12.2
+async-substrate-interface==1.6.4
+scalecodec==1.2.12
+scikit-learn==1.9.0
+numpy
+joblib
+requests
+pandas

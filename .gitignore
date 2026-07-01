@@ -1,0 +1,5 @@
+miner_env/
+__pycache__/
+*.pyc
+poker44/miner_model/artifacts/
+poker44/miner_model/data_cache/
